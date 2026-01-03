@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Максат & Алина — 26 августа 2026</title>
+  <meta name="description" content="Онлайн приглашение на свадьбу Максата и Алины — 26 августа 2026, Атырау" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#0a0b0d;
+      --bg2:#0f1116;
+      --text:#f4f4f4;
+      --muted:rgba(255,255,255,.72);
+      --line:rgba(255,255,255,.10);
+      --btn:rgba(255,255,255,.10);
+      --btn2:rgba(255,255,255,.16);
+      --radius:20px;
+      --shadow:0 18px 70px rgba(0,0,0,.55);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      background:
+        radial-gradient(1000px 600px at 50% 0%, rgba(255,255,255,.06), transparent 60%),
+        radial-gradient(900px 500px at 10% 20%, rgba(255,255,255,.035), transparent 55%),
+        var(--bg);
+      color:var(--text);
+      font-family: Inter, system-ui,-apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      letter-spacing:.01em;
+    }
+    a{color:inherit}
+    .container{max-width:980px;margin:0 auto}
+    /* Top nav (hamburger like the reference) */
+    .nav{
+      position:fixed;left:0;right:0;top:0;
+      z-index:50;
+      backdrop-filter: blur(10px);
+      background: rgba(10,11,13,.55);
+      border-bottom:1px solid rgba(255,255,255,.08);
+    }
+    .nav-inner{
+      max-width:980px;margin:0 auto;
+      display:flex;align-items:center;justify-content:space-between;
+      padding:12px 16px;
+    }
+    .brand{
+      font-family:"Cormorant Garamond", serif;
+      letter-spacing:.10em;
+      text-transform:uppercase;
+      font-size:14px;
+      color:rgba(255,255,255,.85);
+    }
+    .hamb{
+      width:44px;height:38px;border-radius:14px;
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.04);
+      display:flex;align-items:center;justify-content:center;
+      cursor:pointer;
+      user-select:none;
+    }
+    .hamb span{
+      display:block;width:18px;height:2px;background:rgba(255,255,255,.85);
+      position:relative;
+    }
+    .hamb span:before,.hamb span:after{
+      content:"";position:absolute;left:0;width:18px;height:2px;background:rgba(255,255,255,.85);
+    }
+    .hamb span:before{top:-6px}
+    .hamb span:after{top:6px}
+
+    .menu{
+      position:fixed;inset:0;
+      background: rgba(10,11,13,.92);
+      backdrop-filter: blur(16px);
+      z-index:60;
+      display:none;
+      padding:22px 16px;
+    }
+    .menu.open{display:block}
+    .menu-card{
+      max-width:520px;margin:70px auto 0;
+      border:1px solid rgba(255,255,255,.12);
+      border-radius:26px;
+      background: rgba(255,255,255,.04);
+      box-shadow: var(--shadow);
+      padding:18px 16px;
+    }
+    .menu a{
+      display:block;
+      padding:14px 12px;
+      border-radius:16px;
+      border:1px solid rgba(255,255,255,.08);
+      text-decoration:none;
+      margin:10px 0;
+      font-weight:600;
+      color:rgba(255,255,255,.88);
+      background: rgba(255,255,255,.03);
+    }
+    .menu a:hover{background: rgba(255,255,255,.06)}
+    .menu .close{
+      display:flex;justify-content:flex-end;max-width:520px;margin:0 auto;
+    }
+    .xbtn{
+      width:44px;height:38px;border-radius:14px;
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.04);
+      display:flex;align-items:center;justify-content:center;
+      cursor:pointer;
+    }
+    .xbtn:before{
+      content:"✕";font-size:16px;color:rgba(255,255,255,.88);
+    }
+
+    /* Sections */
+    .spacer{height:64px}
+    section{padding:18px 16px}
+    .hero{
+      padding-top:86px;
+    }
+    .hero-card{
+      border:1px solid rgba(255,255,255,.12);
+      border-radius:28px;
+      overflow:hidden;
+      background: rgba(255,255,255,.03);
+      box-shadow: var(--shadow);
+    }
+    .hero-photo{
+      position:relative;
+      height:min(78vh, 740px);
+      background:#000;
+    }
+    .hero-photo img{
+      width:100%;height:100%;object-fit:cover;
+      filter: grayscale(100%) contrast(1.07) brightness(.92);
+      transform:scale(1.02);
+    }
+    .hero-photo:after{
+      content:"";
+      position:absolute;inset:0;
+      background: linear-gradient(180deg, rgba(0,0,0,.18), rgba(0,0,0,.70));
+      pointer-events:none;
+    }
+    .hero-text{
+      position:absolute;inset:0;
+      display:flex;flex-direction:column;
+      align-items:center;justify-content:flex-start;
+      text-align:center;
+      padding:26px 16px;
+    }
+    .mono{
+      font-family:"Cormorant Garamond", serif;
+      font-size:86px;line-height:1;
+      letter-spacing:.06em;
+      margin:10px 0 8px;
+      text-transform:uppercase;
+    }
+    .names{
+      font-family:"Cormorant Garamond", serif;
+      font-size:18px;
+      letter-spacing:.22em;
+      text-transform:uppercase;
+      color:rgba(255,255,255,.90);
+    }
+    .sub{
+      margin-top:14px;
+      color:rgba(255,255,255,.78);
+      font-size:14px;
+      line-height:1.7;
+      max-width:620px;
+    }
+    .date-inline{
+      margin-top:22px;
+      display:flex;gap:10px;flex-wrap:wrap;justify-content:center;
+    }
+    .chip{
+      padding:10px 12px;
+      border:1px solid rgba(255,255,255,.12);
+      border-radius:999px;
+      background: rgba(255,255,255,.04);
+      color:rgba(255,255,255,.86);
+      font-size:12px;
+      letter-spacing:.16em;
+      text-transform:uppercase;
+    }
+
+    /* Big image blocks like the reference site */
+    .fullimg{
+      border:1px solid rgba(255,255,255,.12);
+      border-radius:28px;
+      overflow:hidden;
+      background:#000;
+      box-shadow: 0 14px 50px rgba(0,0,0,.45);
+    }
+    .fullimg img{width:100%;height:auto;display:block;filter: grayscale(100%) contrast(1.06) brightness(.95)}
+    .card{
+      border:1px solid rgba(255,255,255,.12);
+      border-radius:26px;
+      background: rgba(15,17,22,.72);
+      backdrop-filter: blur(10px);
+      padding:18px 16px;
+      box-shadow: 0 14px 44px rgba(0,0,0,.35);
+    }
+    h2{
+      margin:0 0 10px;
+      font-family:"Cormorant Garamond", serif;
+      font-size:26px;
+      letter-spacing:.02em;
+    }
+    .muted{color:var(--muted);line-height:1.75;margin:0}
+    .hr{height:1px;background:rgba(255,255,255,.10);margin:14px 0}
+    .grid{
+      display:grid;gap:14px;
+      grid-template-columns: 1fr 1fr;
+    }
+    @media (max-width:860px){.grid{grid-template-columns:1fr}}
+    .timeline{display:grid;gap:10px;margin-top:6px}
+    .t{
+      display:flex;justify-content:space-between;gap:12px;
+      padding:12px 12px;
+      border-radius:18px;
+      border:1px dashed rgba(255,255,255,.14);
+      background: rgba(255,255,255,.02);
+    }
+    .t b{letter-spacing:.08em}
+    .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;
+      padding:12px 14px;
+      border-radius:18px;
+      border:1px solid rgba(255,255,255,.12);
+      background: var(--btn);
+      text-decoration:none;
+      font-weight:700;
+      font-size:14px;
+      transition: transform .08s ease, background .2s ease;
+    }
+    .btn:hover{transform: translateY(-1px); background: var(--btn2)}
+    .btn.primary{background: rgba(255,255,255,.18); border-color: rgba(255,255,255,.24)}
+    .tag{
+      display:inline-block;margin-top:10px;
+      padding:7px 10px;border-radius:999px;
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.03);
+      font-size:12px;
+      letter-spacing:.14em;
+      text-transform:uppercase;
+      color:rgba(255,255,255,.72);
+    }
+
+    /* Countdown (same idea as the reference) */
+    .countdown{
+      display:grid;grid-template-columns: repeat(4, 1fr);
+      gap:10px;margin-top:12px;
+    }
+    @media (max-width:520px){ .countdown{grid-template-columns: repeat(2, 1fr)} }
+    .cd{
+      border:1px solid rgba(255,255,255,.12);
+      border-radius:20px;
+      background: rgba(255,255,255,.03);
+      padding:14px 10px;
+      text-align:center;
+    }
+    .cd .num{
+      font-family:"Cormorant Garamond", serif;
+      font-size:34px;line-height:1;
+      letter-spacing:.06em;
+      font-weight:600;
+    }
+    .cd .lbl{
+      margin-top:8px;
+      font-size:12px;
+      letter-spacing:.18em;
+      text-transform:uppercase;
+      color:rgba(255,255,255,.70);
+    }
+
+    /* RSVP */
+    label{display:block;margin:10px 0 6px;color:rgba(255,255,255,.72);font-size:13px}
+    input, textarea{
+      width:100%;
+      padding:12px 12px;
+      border-radius:18px;
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.04);
+      color:var(--text);
+      outline:none;
+      font-size:14px;
+    }
+    textarea{min-height:96px;resize:vertical}
+    .radios{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+    .radio{
+      flex:1;
+      min-width:180px;
+      border:1px solid rgba(255,255,255,.12);
+      border-radius:18px;
+      background: rgba(255,255,255,.03);
+      padding:12px 12px;
+      display:flex;gap:10px;align-items:center;
+    }
+    .radio input{width:auto}
+    footer{
+      text-align:center;
+      padding:22px 16px 44px;
+      color:rgba(255,255,255,.58);
+      font-size:12.5px;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Fixed Nav -->
+  <div class="nav">
+    <div class="nav-inner">
+      <div class="brand">Максат • Алина</div>
+      <button class="hamb" id="openMenu" aria-label="Открыть меню"><span></span></button>
+    </div>
+  </div>
+
+  <!-- Overlay Menu -->
+  <div class="menu" id="menu">
+    <div class="close"><button class="xbtn" id="closeMenu" aria-label="Закрыть меню"></button></div>
+    <div class="menu-card">
+      <a href="#about" class="mLink">Приглашение</a>
+      <a href="#countdown" class="mLink">Обратный отсчёт</a>
+      <a href="#program" class="mLink">Программа</a>
+      <a href="#place" class="mLink">Локация</a>
+      <a href="#dress" class="mLink">Дресс‑код</a>
+      <a href="#rsvp" class="mLink">RSVP</a>
+    </div>
+  </div>
+
+  <!-- HERO (photo with monogram like the reference) -->
+  <section class="hero container" id="about">
+    <div class="hero-card">
+      <div class="hero-photo">
+        <!-- Placeholder image (заменим на ваши фото) -->
+        <img src="https://images.unsplash.com/photo-1523438097201-512ae7d59c21?auto=format&fit=crop&w=1600&q=80" alt="Фото пары">
+        <div class="hero-text">
+          <div class="mono">М&А</div>
+          <div class="names">МАКСАТ &nbsp;•&nbsp; АЛИНА</div>
+          <div class="sub">
+            Мы будем счастливы, если вы разделите с нами этот особенный день.
+            <br>Атырау • 26 августа 2026
+          </div>
+
+          <div class="date-inline">
+            <div class="chip">26 • 08 • 2026</div>
+            <div class="chip">13:00 – 20:00</div>
+            <div class="chip">Open air + Банкет</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Big image divider (like the reference sections with photos) -->
+  <section class="container">
+    <div class="fullimg">
+      <img src="https://images.unsplash.com/photo-1529634891011-86a86c9d3f50?auto=format&fit=crop&w=1800&q=80" alt="Атмосфера">
+    </div>
+  </section>
+
+  <!-- Countdown -->
+  <section class="container" id="countdown">
+    <div class="card">
+      <h2>До свадьбы осталось</h2>
+      <p class="muted">Мы ждём этот день и будем рады видеть вас рядом 💛</p>
+      <div class="countdown" aria-label="Обратный отсчёт">
+        <div class="cd"><div class="num" id="d">0</div><div class="lbl">дней</div></div>
+        <div class="cd"><div class="num" id="h">0</div><div class="lbl">часов</div></div>
+        <div class="cd"><div class="num" id="m">0</div><div class="lbl">минут</div></div>
+        <div class="cd"><div class="num" id="s">0</div><div class="lbl">секунд</div></div>
+      </div>
+      <div class="tag">26 августа 2026 • 13:00</div>
+    </div>
+  </section>
+
+  <!-- Program + Details -->
+  <section class="container" id="program">
+    <div class="grid">
+      <div class="card">
+        <h2>Программа дня</h2>
+        <div class="timeline">
+          <div class="t"><b>13:00</b><span class="muted">Сбор гостей • welcome</span></div>
+          <div class="t"><b>14:00</b><span class="muted">Выездная роспись</span></div>
+          <div class="t"><b>14:30</b><span class="muted">Фуршет • фото/видео</span></div>
+          <div class="t"><b>16:00</b><span class="muted">Банкет • ведущий • DJ</span></div>
+          <div class="t"><b>19:30</b><span class="muted">Торт • финал</span></div>
+        </div>
+        <div class="tag">Тайминг уточним ближе к дате</div>
+      </div>
+
+      <div class="card" id="place">
+        <h2>Локация</h2>
+        <p class="muted">
+          <b>Место:</b> (добавим после выбора площадки)<br>
+          <b>Адрес:</b> (улица, дом)<br>
+          <b>Ориентир:</b> (уточним)
+        </p>
+        <div class="hr"></div>
+        <div class="btns">
+          <a class="btn" target="_blank" rel="noopener" href="https://2gis.kz/atyrau">Открыть 2GIS</a>
+          <a class="btn" target="_blank" rel="noopener" href="https://maps.google.com/?q=Atyrau">Google Maps</a>
+        </div>
+        <p class="muted" style="margin-top:12px">
+          После выбора локации мы вставим точную ссылку на карту, и вам будет легко доехать.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Another big image divider -->
+  <section class="container">
+    <div class="fullimg">
+      <img src="https://images.unsplash.com/photo-1520857014576-2c4f4c972b57?auto=format&fit=crop&w=1800&q=80" alt="Детали">
+    </div>
+  </section>
+
+  <!-- Dress code + Wishes -->
+  <section class="container">
+    <div class="grid">
+      <div class="card" id="dress">
+        <h2>Дресс‑код</h2>
+        <p class="muted">
+          Нам будет очень приятно, если вы поддержите стиль вечера:
+          <br><b>чёрный • белый • беж • серый</b>
+          <br>Open air: на вечер можно взять лёгкую накидку.
+        </p>
+        <div class="tag">Элегантная классика</div>
+      </div>
+
+      <div class="card">
+        <h2>Пожелания</h2>
+        <p class="muted">
+          Самое главное — ваше присутствие.
+          <br>Если захотите поздравить — будем рады конверту/сертификату.
+          <br>Цветы по желанию (в августе жарко, они быстро вянут).
+        </p>
+        <div class="tag">Спасибо, что вы с нами</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RSVP -->
+  <section class="container" id="rsvp">
+    <div class="card">
+      <h2>RSVP — подтвердите участие</h2>
+      <p class="muted">Пожалуйста, заполните форму до: <b>(вставите дедлайн)</b></p>
+      <div class="hr"></div>
+
+      <form id="rsvpForm">
+        <label>Ваше имя и фамилия</label>
+        <input name="name" required placeholder="Например: Айгуль С." />
+
+        <label>Вы сможете прийти?</label>
+        <div class="radios">
+          <label class="radio"><input type="radio" name="answer" value="Я смогу прийти" checked> Я смогу прийти</label>
+          <label class="radio"><input type="radio" name="answer" value="Я не смогу прийти"> Я не смогу прийти</label>
+        </div>
+
+        <label>Сколько человек будет от вас?</label>
+        <input name="count" type="number" min="1" max="6" value="1"/>
+
+        <label>Комментарий (аллергии/вопросы)</label>
+        <textarea name="comment" placeholder="Например: без рыбы / приду позже / вегетарианец"></textarea>
+
+        <div class="btns">
+          <button class="btn primary" type="submit">Отправить</button>
+          <a class="btn" href="#about">Наверх</a>
+        </div>
+
+        <p class="muted" style="margin-top:12px">
+          После отправки откроется WhatsApp с готовым сообщением (самый простой способ).
+          Если хотите — сделаю сбор ответов в Google Таблицу.
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="container">
+    Максат & Алина • 26.08.2026 • Атырау
+  </footer>
+
+  <script>
+    // ===== MENU =====
+    const menu = document.getElementById('menu');
+    document.getElementById('openMenu').addEventListener('click', ()=> menu.classList.add('open'));
+    document.getElementById('closeMenu').addEventListener('click', ()=> menu.classList.remove('open'));
+    document.querySelectorAll('.mLink').forEach(a => a.addEventListener('click', ()=> menu.classList.remove('open')));
+
+    // ===== COUNTDOWN =====
+    // Local time in Atyrau (Asia/Atyrau is usually UTC+5; JS uses user's local time, that's OK visually)
+    const target = new Date('2026-08-26T13:00:00'); // 26 Aug 2026, 13:00
+    const $d = document.getElementById('d');
+    const $h = document.getElementById('h');
+    const $m = document.getElementById('m');
+    const $s = document.getElementById('s');
+
+    function tick(){
+      const now = new Date();
+      let diff = Math.max(0, target - now);
+
+      const days = Math.floor(diff / (1000*60*60*24));
+      diff -= days * (1000*60*60*24);
+      const hours = Math.floor(diff / (1000*60*60));
+      diff -= hours * (1000*60*60);
+      const mins = Math.floor(diff / (1000*60));
+      diff -= mins * (1000*60);
+      const secs = Math.floor(diff / 1000);
+
+      $d.textContent = String(days);
+      $h.textContent = String(hours).padStart(2,'0');
+      $m.textContent = String(mins).padStart(2,'0');
+      $s.textContent = String(secs).padStart(2,'0');
+    }
+    tick();
+    setInterval(tick, 1000);
+
+    // ===== RSVP to WhatsApp =====
+    // Вставьте номер WhatsApp в международном формате без "+" и пробелов (КЗ: 7XXXXXXXXXX)
+    const WHATSAPP_NUMBER = "7XXXXXXXXXX";
+
+    document.getElementById('rsvpForm').addEventListener('submit', (e)=>{
+      e.preventDefault();
+      const fd = new FormData(e.target);
+      const name = fd.get('name');
+      const answer = fd.get('answer');
+      const count = fd.get('count');
+      const comment = fd.get('comment');
+
+      const text =
+`RSVP на свадьбу Максат & Алина (26.08.2026)
+Имя: ${name}
+Ответ: ${answer}
+Кол-во гостей: ${count}
+Комментарий: ${comment || "-"}`;
+
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+      window.open(url, "_blank");
+    });
+  </script>
+</body>
+</html>
